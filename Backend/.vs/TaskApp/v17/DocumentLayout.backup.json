@@ -1,0 +1,456 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\extensions\\myextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:extensions\\myextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\extensions\\taskdtoextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:extensions\\taskdtoextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\taskapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:taskapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250827032743_user.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250827032743_user.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250827032743_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250827032743_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:data\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\data\\taskapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:data\\taskapplicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:models\\taskmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\data\\database configuration\\tasktableconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:data\\database configuration\\tasktableconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\services\\userservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:services\\userservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250901005403_change_table_with_default.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250901005403_change_table_with_default.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250901004328_latest-db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250901004328_latest-db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250901005516_default_value_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250901005516_default_value_category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250901005616_na_update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250901005616_na_update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\taskapplicationcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\taskapplicationcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250901004224_newd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250901004224_newd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\migrations\\20250826014130_initial_migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:migrations\\20250826014130_initial_migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\taskapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:taskapp.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|c:\\users\\trainee-sumaylo\\source\\repos\\activity\\backend\\taskapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{83365EC2-26ED-A8E6-B256-713DA004817F}|TaskApp.csproj|solutionrelative:taskapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:41:33.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowAgAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T01:09:08.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250827032743_user.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250827032743_user.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250827032743_user.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250827032743_user.cs",
+              "RelativeToolTip": "Migrations\\20250827032743_user.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:27:43.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskApp",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+              "RelativeDocumentMoniker": "TaskApp.csproj",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+              "RelativeToolTip": "TaskApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T01:09:06.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T00:41:40.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "Controllers\\TaskController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwHkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:56:35.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "myExtension.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Extensions\\myExtension.cs",
+              "RelativeDocumentMoniker": "Extensions\\myExtension.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Extensions\\myExtension.cs",
+              "RelativeToolTip": "Extensions\\myExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:13:42.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskDtoExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Extensions\\TaskDtoExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\TaskDtoExtensions.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Extensions\\TaskDtoExtensions.cs",
+              "RelativeToolTip": "Extensions\\TaskDtoExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T01:00:55.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Dtos\\TaskDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Dtos\\TaskDto.cs",
+              "RelativeToolTip": "Dtos\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T01:42:29.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "Data\\DataSeeder.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\DataSeeder.cs",
+              "RelativeToolTip": "Data\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T00:44:32.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250827032743_user.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250827032743_user.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250827032743_user.Designer.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250827032743_user.Designer.cs",
+              "RelativeToolTip": "Migrations\\20250827032743_user.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:36:46.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskModel.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Models\\TaskModel.cs",
+              "RelativeDocumentMoniker": "Models\\TaskModel.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Models\\TaskModel.cs",
+              "RelativeToolTip": "Models\\TaskModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:42:08.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:21:02.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\TaskApplicationContext.cs",
+              "RelativeDocumentMoniker": "Data\\TaskApplicationContext.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\TaskApplicationContext.cs",
+              "RelativeToolTip": "Data\\TaskApplicationContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T00:46:07.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskTableConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\Database Configuration\\TaskTableConfiguration.cs",
+              "RelativeDocumentMoniker": "Data\\Database Configuration\\TaskTableConfiguration.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Data\\Database Configuration\\TaskTableConfiguration.cs",
+              "RelativeToolTip": "Data\\Database Configuration\\TaskTableConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T06:32:18.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Services\\UserServices\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserServices\\IUserService.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Services\\UserServices\\IUserService.cs",
+              "RelativeToolTip": "Services\\UserServices\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T03:22:09.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250901005403_change_table_with_default.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005403_change_table_with_default.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901005403_change_table_with_default.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005403_change_table_with_default.cs",
+              "RelativeToolTip": "Migrations\\20250901005403_change_table_with_default.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:54:03.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250901004328_latest-db.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901004328_latest-db.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901004328_latest-db.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901004328_latest-db.cs",
+              "RelativeToolTip": "Migrations\\20250901004328_latest-db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:43:28.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250901005516_default_value_category.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005516_default_value_category.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901005516_default_value_category.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005516_default_value_category.cs",
+              "RelativeToolTip": "Migrations\\20250901005516_default_value_category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:55:17.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250901005616_na_update.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005616_na_update.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901005616_na_update.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901005616_na_update.cs",
+              "RelativeToolTip": "Migrations\\20250901005616_na_update.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:56:16.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaskApplicationContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\TaskApplicationContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\TaskApplicationContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\TaskApplicationContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\TaskApplicationContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:43:47.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250901004224_newD.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901004224_newD.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901004224_newD.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250901004224_newD.cs",
+              "RelativeToolTip": "Migrations\\20250901004224_newD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T00:42:25.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250826014130_initial_migration.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250826014130_initial_migration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250826014130_initial_migration.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\Migrations\\20250826014130_initial_migration.cs",
+              "RelativeToolTip": "Migrations\\20250826014130_initial_migration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T01:41:30.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T01:09:00.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TaskApp.http",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.http",
+              "RelativeDocumentMoniker": "TaskApp.http",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.http",
+              "RelativeToolTip": "TaskApp.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-26T07:52:45.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TaskApp.csproj",
+              "DocumentMoniker": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+              "RelativeDocumentMoniker": "TaskApp.csproj",
+              "ToolTip": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+              "RelativeToolTip": "TaskApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-26T00:41:47.497Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
