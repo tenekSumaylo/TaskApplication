@@ -6,11 +6,8 @@ import { api } from "./Api";
 export default function App() { 
 
   const [tasks, setTasks] = useState([]); 
-
   const [loading, setLoading] = useState(true); 
-
   const [error, setError] = useState(""); 
-
   const[title, setTitle] = useState("");
   const[dueDate, setDueDate] = useState("");
   const[saving, setSaving] = useState(false);
@@ -51,10 +48,11 @@ function startEdit(task) {
   setEditId(task.id);
   setEditTitle(task.title ?? "");
   setEditCategory(task.category ?? "");
-  setEstimatedHours(task.estimatedHours ?? "");
+  setEditEstimatedHours(task.estimatedHours ?? "");
 
   const d = task.dueDate ? new Date(task.dueDate) : null;
   const ymd = d ? `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2,"0")}-${String(d.getDate()).padStart(2, "0")}` : "";
+  setEditDueDate(ymd);
 }
 
 function cancelEdit() {
@@ -189,7 +187,7 @@ async function toggleDone(task) {
         <p className="text-gray-600">Create a task and it will appear below</p>
       </header>
       <div className="flex justify-center" >
-        <button onClick={ExcelExport} className="w-3xs bg-blue-600 rounded-xl text-white align align-middle content content-center h-10">Export to Excel</button>
+        <button onClick={ExcelExport} className="w-3xs bg-green-600 rounded-xl text-white align align-middle content content-center h-10">Export to Excel</button>
       </div>
 
       <main className="max-w-4xl mx-auto p-6 space-y-6">

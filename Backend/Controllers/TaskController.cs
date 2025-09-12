@@ -1,9 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Infrastructure.Internal;
-using System;
 using System.ComponentModel.DataAnnotations;
-using System.Globalization;
 using TaskApp.Data;
 using TaskApp.Dtos;
 using TaskApp.Extensions;
@@ -15,7 +12,6 @@ namespace TaskApp.Controllers
     [Route("api/[controller]")] 
     public class TasksController : ControllerBase
     {
-
         private readonly TaskApplicationContext _db;
         private readonly DbSet<TaskModel> _dbSet;
         private readonly ILogger<TasksController> _logger;
@@ -27,6 +23,8 @@ namespace TaskApp.Controllers
         }
 
         [HttpGet]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
         public async Task<IActionResult> GetAll()
         {
             try
@@ -42,6 +40,9 @@ namespace TaskApp.Controllers
         // READ ONE: GET /api/tasks/{id} 
 
         [HttpGet("{id:int}")]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
         public async Task<IActionResult> GetById(int id)
         {
             try
@@ -61,6 +62,8 @@ namespace TaskApp.Controllers
 
 
         [HttpPost]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
         public async Task<IActionResult> Create([FromBody] TaskRequest dto)
         {
             try
@@ -80,6 +83,9 @@ namespace TaskApp.Controllers
         }
 
         [HttpPut("{id:int}")]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
         public async Task<IActionResult> Update(int id, [FromBody] TaskRequest dto)
         {
             try
@@ -96,7 +102,7 @@ namespace TaskApp.Controllers
                     }
                     throw new Exception( "User not found... Cannot be updated" );
                 }
-                throw new Exception("Model state invalid");
+                return NotFound($"User {id} not found");
             }
             catch ( Exception ex )
             {
@@ -105,6 +111,9 @@ namespace TaskApp.Controllers
         }
 
         [HttpDelete("{id}")]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [ProducesResponseType(StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(StatusCodes.Status404NotFound)]
         public async Task<IActionResult> Delete([Required][FromRoute] int id)
         {
             try

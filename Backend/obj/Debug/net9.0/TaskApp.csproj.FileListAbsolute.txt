@@ -495,3 +495,4 @@ C:\Users\TRAINEE-SUMAYLO\source\repos\Activity\Backend\obj\Debug\net9.0\refint\T
 C:\Users\TRAINEE-SUMAYLO\source\repos\Activity\Backend\obj\Debug\net9.0\TaskApp.pdb
 C:\Users\TRAINEE-SUMAYLO\source\repos\Activity\Backend\obj\Debug\net9.0\TaskApp.genruntimeconfig.cache
 C:\Users\TRAINEE-SUMAYLO\source\repos\Activity\Backend\obj\Debug\net9.0\ref\TaskApp.dll
+C:\Users\TRAINEE-SUMAYLO\source\repos\Activity\Backend\obj\Debug\net9.0\TaskApp.sourcelink.json

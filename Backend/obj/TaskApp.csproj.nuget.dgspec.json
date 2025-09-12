@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj": {}
+    "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\TaskApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj": {
+    "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\TaskApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+        "projectUniqueName": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\TaskApp.csproj",
         "projectName": "TaskApp",
-        "projectPath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+        "projectPath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\TaskApp.csproj",
         "packagesPath": "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\obj\\",
+        "outputPath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -73,6 +73,10 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.8, )"
+            },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.22.1, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",

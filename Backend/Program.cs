@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using TaskApp.Data;
+using TaskApp.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,8 +15,9 @@ builder.Services.AddDbContext<TaskApplicationContext>( options =>
     options.UseSqlServer(connection);
 });
 
-builder.Services.AddSwaggerGen();
+builder.Services.AddMvcCore();
 
+builder.Services.AddSwaggerGen();
 builder.Services.AddCors( options =>
 {
     options.AddPolicy("DevCors", p =>
@@ -37,9 +39,38 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 app.UseCors("DevCors");
-
-app.UseHttpsRedirection();
+//app.UseHttpsRedirection();
 app.MapControllers();
 app.UseAuthorization();
-app.EnsurePopulated();
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<TaskApplicationContext>();
+    context.Database.Migrate();
+    if ( !context.Tasks.Any())
+    {
+        context.Tasks.AddRange(
+                new TaskModel
+                {
+                    Id = 0, Category = "Work", EstimateHours = 2, IsDone = false, DueDate = DateOnly.FromDateTime(DateTime.Now), Title = "Containerize task"
+                },
+                new TaskModel
+                {
+                    Category = "Personal",
+                    EstimateHours = 3,
+                    IsDone = false,
+                    DueDate = DateOnly.FromDateTime(DateTime.Now),
+                    Title = "play basketball"
+                },
+                new TaskModel
+                {
+                    Category = "Work",
+                    EstimateHours = 3,
+                    IsDone = false,
+                    DueDate = DateOnly.FromDateTime(DateTime.Now),
+                    Title = "Secret work"
+                }
+            );
+        context.SaveChanges();
+    }
+}
 app.Run();

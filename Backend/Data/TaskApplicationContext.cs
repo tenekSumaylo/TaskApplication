@@ -24,7 +24,6 @@ namespace TaskApp.Data
                 entity.HasIndex( i => i.Title).IsUnique();
                 entity.Property(i => i.EstimateHours).HasColumnName("EstimatedHours");
                 entity.Property(i => i.Category).HasDefaultValue("N/A");
-
             });
         }
 

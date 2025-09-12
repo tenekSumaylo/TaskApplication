@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xKz5c9VGU4s=",
+  "dgSpecHash": "M9mOGqP2cgM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\Backend\\TaskApp.csproj",
+  "projectFilePath": "C:\\Users\\TRAINEE-SUMAYLO\\source\\repos\\Activity\\backend\\TaskApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
@@ -50,6 +50,7 @@
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\microsoft.openapi\\1.6.23\\microsoft.openapi.1.6.23.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
     "C:\\Users\\TRAINEE-SUMAYLO\\.nuget\\packages\\swashbuckle.aspnetcore\\9.0.3\\swashbuckle.aspnetcore.9.0.3.nupkg.sha512",
